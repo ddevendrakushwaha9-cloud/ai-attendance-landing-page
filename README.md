@@ -6,6 +6,7 @@ The frontend presents a modern landing page, teacher and student workflows, face
 
 ## Live Demo
 
+- **SnapClass Landing Page:** [SnapClass | AI powered Attendance System](https://ai-attendance-landing-page-ifhnd02mh-ddevendrakushwaha9-2280.vercel.app/)
 - **AI Attendance Application:** https://snapclass-attendancesystem.streamlit.app/
 
 ## Features
